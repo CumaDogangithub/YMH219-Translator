@@ -6,5 +6,9 @@ namespace YMH219_Translator
         {
             InitializeComponent();
         }
+        private void btnCevir_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
