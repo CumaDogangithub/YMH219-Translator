@@ -10,10 +10,10 @@ namespace YMH219_Translator.Models
     internal class CeviriYaniti
     {
         [JsonPropertyName("reponseData")]
-        public YanitVerisi? ReponseData { get; set; }
+        public YanitVerisi? ResponseData { get; set; }
 
         [JsonPropertyName("reponseDetails")]
-        public string? ReponseDetails { get; set; }
+        public string? ResponseDetails { get; set; }
 
     }
     //JSON'daki 'reponseData' kutunsunun içindeki 'translatedText' alanını karşılayacak property
