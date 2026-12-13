@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.cmbKaynakDil = new ComboBox();
-            this.cmbHedefDil = new ComboBox();
-            this.txtKaynakMetin = new TextBox();
-            this.txtHedefMetin = new TextBox();
+            cmbKaynakDil = new ComboBox();
+            cmbHedefDil = new ComboBox();
+            txtKaynakMetin = new TextBox();
+            txtHedefMetin = new TextBox();
             lblDurum = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -42,44 +42,43 @@
             // 
             // cmbKaynakDil
             // 
-            this.cmbKaynakDil.DropDownStyle = ComboBoxStyle.DropDownList;
-            this.cmbKaynakDil.FormattingEnabled = true;
-            this.cmbKaynakDil.Location = new Point(117, 45);
-            this.cmbKaynakDil.Name = "cmbKaynakDil";
-            this.cmbKaynakDil.Size = new Size(121, 23);
-            this.cmbKaynakDil.TabIndex = 0;
-            this.cmbKaynakDil.SelectedIndexChanged += this.comboBox1_SelectedIndexChanged;
+            cmbKaynakDil.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbKaynakDil.FormattingEnabled = true;
+            cmbKaynakDil.Location = new Point(117, 45);
+            cmbKaynakDil.Name = "cmbKaynakDil";
+            cmbKaynakDil.Size = new Size(250, 23);
+            cmbKaynakDil.TabIndex = 0;
             // 
             // cmbHedefDil
             // 
-            this.cmbHedefDil.DropDownStyle = ComboBoxStyle.DropDownList;
-            this.cmbHedefDil.FormattingEnabled = true;
-            this.cmbHedefDil.Location = new Point(523, 45);
-            this.cmbHedefDil.Name = "cmbHedefDil";
-            this.cmbHedefDil.Size = new Size(121, 23);
-            this.cmbHedefDil.TabIndex = 1;
+            cmbHedefDil.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbHedefDil.FormattingEnabled = true;
+            cmbHedefDil.Location = new Point(523, 45);
+            cmbHedefDil.Name = "cmbHedefDil";
+            cmbHedefDil.Size = new Size(250, 23);
+            cmbHedefDil.TabIndex = 1;
             // 
             // txtKaynakMetin
             // 
-            this.txtKaynakMetin.Location = new Point(117, 110);
-            this.txtKaynakMetin.Multiline = true;
-            this.txtKaynakMetin.Name = "txtKaynakMetin";
-            this.txtKaynakMetin.Size = new Size(100, 23);
-            this.txtKaynakMetin.TabIndex = 2;
+            txtKaynakMetin.Location = new Point(117, 110);
+            txtKaynakMetin.Multiline = true;
+            txtKaynakMetin.Name = "txtKaynakMetin";
+            txtKaynakMetin.Size = new Size(250, 122);
+            txtKaynakMetin.TabIndex = 2;
             // 
             // txtHedefMetin
             // 
-            this.txtHedefMetin.Location = new Point(523, 99);
-            this.txtHedefMetin.Multiline = true;
-            this.txtHedefMetin.Name = "txtHedefMetin";
-            this.txtHedefMetin.ReadOnly = true;
-            this.txtHedefMetin.Size = new Size(100, 23);
-            this.txtHedefMetin.TabIndex = 3;
+            txtHedefMetin.Location = new Point(523, 110);
+            txtHedefMetin.Multiline = true;
+            txtHedefMetin.Name = "txtHedefMetin";
+            txtHedefMetin.ReadOnly = true;
+            txtHedefMetin.Size = new Size(250, 122);
+            txtHedefMetin.TabIndex = 3;
             // 
             // lblDurum
             // 
             lblDurum.AutoSize = true;
-            lblDurum.Location = new Point(117, 570);
+            lblDurum.Location = new Point(430, 313);
             lblDurum.Name = "lblDurum";
             lblDurum.Size = new Size(38, 15);
             lblDurum.TabIndex = 4;
@@ -93,7 +92,6 @@
             label2.Size = new Size(62, 15);
             label2.TabIndex = 5;
             label2.Text = "Kaynak Dil";
-            label2.Click += label2_Click;
             // 
             // label3
             // 
@@ -124,9 +122,9 @@
             // 
             // btnCevir
             // 
-            btnCevir.Location = new Point(392, 188);
+            btnCevir.Location = new Point(368, 345);
             btnCevir.Name = "btnCevir";
-            btnCevir.Size = new Size(75, 23);
+            btnCevir.Size = new Size(162, 37);
             btnCevir.TabIndex = 9;
             btnCevir.Text = "Çevir";
             btnCevir.UseVisualStyleBackColor = true;
@@ -143,10 +141,10 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(lblDurum);
-            Controls.Add(this.txtHedefMetin);
-            Controls.Add(this.txtKaynakMetin);
-            Controls.Add(this.cmbHedefDil);
-            Controls.Add(this.cmbKaynakDil);
+            Controls.Add(txtHedefMetin);
+            Controls.Add(txtKaynakMetin);
+            Controls.Add(cmbHedefDil);
+            Controls.Add(cmbKaynakDil);
             Name = "Form1";
             Text = "Çok Dilli Çeviri Uygulaması";
             ResumeLayout(false);
@@ -155,10 +153,10 @@
 
         #endregion
 
-        private ComboBox comboBox1;
-        private ComboBox comboBox2;
-        private TextBox textBox1;
-        private TextBox textBox2;
+        private ComboBox cmbKaynakDil;
+        private ComboBox cmbHedefDil;
+        private TextBox txtKaynakMetin;
+        private TextBox txtHedefMetin;
         private Label lblDurum;
         private Label label2;
         private Label label3;

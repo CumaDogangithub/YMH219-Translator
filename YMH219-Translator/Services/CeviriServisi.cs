@@ -26,7 +26,7 @@ namespace YMH219_Translator.Services
             //metin url için güvenli hale getir
             string kodlanmisMetin = Uri.EscapeDataString(metin);
             string url = $"https://api.mymemory.translated.net/get?q={kodlanmisMetin}&langpair={kaynakDil}|{hedefDil}";
-
+            
             //api'ye asenkron GET isteği at ve cevabı bekle
             HttpResponseMessage cevap = await _httpClient.GetAsync(url);
             cevap.EnsureSuccessStatusCode(); // Hata kodu(404,500 vb.) varsa hata fırlat
@@ -38,8 +38,7 @@ namespace YMH219_Translator.Services
             string? ceviri = sonuc?.ResponseData?.TranslatedText;
             if (string.IsNullOrEmpty(ceviri))
                 throw new Exception("Çeviri serivisnden geçerli bir yanıt alınamadı.");
-            
-            
+           
             return ceviri;
 
         }
